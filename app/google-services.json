@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "959676438168",
+    "project_id": "quickchat-c060a",
+    "storage_bucket": "quickchat-c060a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959676438168:android:f08540b87afd56bd6da2ed",
+        "android_client_info": {
+          "package_name": "com.example.quickchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjYhQIiHpLu9Ay4O2dt2viddukM-l3U5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
